@@ -24,6 +24,7 @@ Each replaced file is an "empty" or interior-less variant of the original asset,
 3. Drag the extracted folders into your server's `resources/` directory
 4. When Windows prompts, choose **Replace the files in the destination**
 5. Restart the affected resources (or restart the server)
+<img width="1920" height="1080" alt="2026-04-17 15-42-59" src="https://github.com/user-attachments/assets/4a8b7554-d6f3-452b-b267-4562bea56b68" />
 
 To revert: re-install the original map resources from Tebex/Keymaster.
 
