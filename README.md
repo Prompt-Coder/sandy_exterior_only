@@ -28,7 +28,7 @@ Each replaced file is an "empty" or interior-less variant of the original asset,
 
 To revert: re-install the original map resources from Tebex/Keymaster.
 
-## Supported maps (20)
+## Supported maps (22)
 
 - cfx_prompt_sandy_shores_fire_department
 - prompt_gym
@@ -39,6 +39,8 @@ To revert: re-install the original map resources from Tebex/Keymaster.
 - prompt_sandy_church
 - prompt_sandy_cityhall
 - prompt_sandy_classic_car_dealership
+- prompt_sandy_corner
+- prompt_sandy_downtown
 - prompt_sandy_fire2
 - prompt_sandy_hospital
 - prompt_sandy_hospital2
